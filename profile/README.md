@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://allianceinterstellar.com"><img alt="allianceinterstellar.com" src="https://img.shields.io/badge/allianceinterstellar.com-0B1220?style=flat-square&labelColor=0B1220&logoColor=67E8F9&logo=icloud"></a>
-  <a href="https://metasignaltech.com"><img alt="metasignaltech.com" src="https://img.shields.io/badge/metasignaltech.com-0B1220?style=flat-square&labelColor=0B1220&logoColor=67E8F9&logo=cloudflare"></a>
+  <a href="https://allianceinterstellar.com"><img alt="allianceinterstellar.com" src="https://img.shields.io/badge/Website-allianceinterstellar.com-67E8F9?style=flat-square&labelColor=0B1220"></a>
+  <a href="https://metasignaltech.com"><img alt="metasignaltech.com" src="https://img.shields.io/badge/Website-metasignaltech.com-A78BFA?style=flat-square&labelColor=0B1220"></a>
 </p>
 
 <p align="center">
