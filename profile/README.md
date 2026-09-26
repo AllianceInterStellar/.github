@@ -19,8 +19,6 @@
 
 Install a private AI agent or digital human on a Linux server **you** control — your own machine, or your own Hetzner account. You bring the cloud credentials; we don't resell compute and don't mark it up. Runs Claude Code and Codex, with chat history that follows you across web, iOS, Android, Windows and macOS.
 
-AgentAura Pro starts at **$9.99/month** on the web.
-
 <p>
   <a href="https://apps.apple.com/us/app/agentaura/id6742031108"><img alt="App Store" src="https://img.shields.io/badge/App_Store-0B1220?style=flat-square&labelColor=0B1220&logoColor=67E8F9&logo=apple"></a>
   <a href="https://play.google.com/store/apps/details?id=com.ai.agent"><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-0B1220?style=flat-square&labelColor=0B1220&logoColor=67E8F9&logo=googleplay"></a>
@@ -34,7 +32,7 @@ AgentAura Pro starts at **$9.99/month** on the web.
 
 ## AI Booster
 
-Intelligent server selection and instant connection, with no configuration to write. Routes span multiple regions; availability and performance vary by location, provider and network conditions. Native apps for iOS, Android, macOS, Windows and Linux — one account, all devices.
+Intelligent server selection and instant connection, with no configuration to write. Routes span multiple regions; availability and performance vary by location, provider and network conditions. Native apps for iOS, Android, macOS, Windows and Linux.
 
 <p>
   <a href="https://apps.apple.com/app/ai-booster/id6753938547"><img alt="App Store" src="https://img.shields.io/badge/App_Store-0B1220?style=flat-square&labelColor=0B1220&logoColor=67E8F9&logo=apple"></a>
